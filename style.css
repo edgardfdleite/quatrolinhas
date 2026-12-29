@@ -396,3 +396,18 @@ a:hover{color:var(--accent)}
   flex-basis:100%;order:3;margin-top:.4rem;padding-top:1.1rem;border-top:1px solid var(--rule);
   font-family:var(--f-mono);font-size:.72rem;letter-spacing:.02em;color:var(--muted);max-width:none;
 }
+
+/* Área do assinante */
+.links-treinos{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;
+  margin:1.25rem 0 0;padding:0;list-style:none;
+}
+.links-treinos a{
+  display:flex;align-items:center;min-height:4rem;height:100%;
+  padding:.85rem 1rem;border:1px solid var(--rule);border-radius:4px;
+  background:var(--paper-2);color:var(--ink);
+}
+.links-treinos a:hover,.links-treinos a:focus-visible{
+  border-color:var(--accent);color:var(--accent);
+}
+@media (max-width:35rem){.links-treinos{grid-template-columns:minmax(0,1fr)}}
